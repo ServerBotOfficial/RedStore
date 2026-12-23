@@ -1,20 +1,20 @@
-
 {
   "catalogue_version": 1,
   "catalogue_name": "RedStore",
   "apps": [
     {
-      "id": "example.app",
-      "name": "Example App",
-      "version": "1.0",
-      "description": "Example listing for testing RedStore.",
-      "developer": "RedStore",
+      "id": "com.samcejko.browser",
+      "name": "Surfari",
+      "version": "1.2.2",
+      "description": "A modern web browser for iOS 6.",
+      "developer": "samcejko",
       "category": "Utilities",
-      "icon": "icons/example.png",
+      "icon": "example.png",
       "screenshots": [],
-      "package_url": "",
+      "package_url": "https://repo.samcejko.eu/",
       "minimum_ios": "6.0",
-      "featured": true
+      "featured": true,
+      "update_available": false
     }
   ]
 }
