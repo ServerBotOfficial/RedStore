@@ -57,6 +57,20 @@
       "minimum_ios": "6.0",
       "featured": true,
       "update_available": false
+    },
+    {
+      "id": "com.torutheredfox.discord",
+      "name": "Old Discord",
+      "version": "6.0",
+      "description": "Transfer files, photos, videos and links between devices using LocalSend.",
+      "developer": "torutheredfox",
+      "category": "Utilities",
+      "icon": "",
+      "screenshots": [],
+      "package_url": "https://github.com/TorutheRedFox/iOS-Discord-Classic/releases/download/0.8.8-prerelease-8-fix/Discord.ipa",
+      "minimum_ios": "6.0",
+      "featured": true,
+      "update_available": false
     }
   ]
 }
