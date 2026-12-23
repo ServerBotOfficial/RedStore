@@ -71,6 +71,20 @@
       "minimum_ios": "6.0",
       "featured": true,
       "update_available": false
+    },    
+    {
+      "id": "ca.adrien.appdrop",
+      "name": "AppDrop",
+      "version": "3.2.1.1",
+      "description": "Browse, search and install over 43,000 vintage iOS apps from iOS 5–10. Features categories, download counts, favourites, folders, dark mode, 17 themes and compatibility filtering.",
+      "developer": "Adrien Ruest-Lorquet",
+      "category": "Utilities",
+      "icon": "https://github.com/AdrienRL1/AppDrop/raw/main/AppDrop/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "screenshots": [],
+      "package_url": "https://github.com/AdrienRL1/AppDrop/releases/download/v3.2.1.1/ca.adrien.appdrop_3.2.1.1_iphoneos-arm.deb",
+      "minimum_ios": "5.0",
+      "featured": true,
+      "update_available": false
     }
   ]
 }
